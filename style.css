@@ -1,0 +1,205 @@
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    color: #333;
+    background-color: #f4f4f4;
+}
+.head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #333;
+    color: #fff;
+    padding: 20px 0;
+}
+.logo { 
+    width: 50px;
+}
+
+.menu-link {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.menu-item{
+    display: inline;
+    margin: 0 15px;
+}
+
+
+.menu-link{
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.menu-link:hover{
+    color: #ff6f61;
+}
+.hero{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfSEvi5sthGTiBuPDQQs-jYYUSfToLmVxWQQ&s') no-repeat center center/cover;
+    height: 100vh;
+    color: #fff;
+    padding: 20px;
+}
+.hero-info {
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 40px;
+    border-radius: 10px;
+    width: 720px;
+    max-width: 100%;
+}
+.hero-title {
+    font-size: 64px;
+    margin: 0;
+}
+.hero-text {
+    font-size: 24px;
+    margin: 20px 0;
+}
+.intro,
+.destination,
+.contact {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 50px 20px;
+    background-color: #fff;
+}
+.intro-title,
+.destinations-title,
+.contact-title {
+    font-size: 40px;
+    color: #333;
+    margin-top: 20px;
+    margin-bottom: 30px;
+    text-align: center;
+}
+.card {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    margin: 20px 0;
+    padding: 20px;
+    width: 900px;
+    max-width: 100%;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+}
+.card-img {
+    width: 150px;
+    height: 150px;
+    flex-shrink: 0;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-right: 20px;
+}
+.card-content {
+    text-align: left;
+}
+.card-title {
+    margin-top: 0;
+    color: #0073e6;
+}
+.card-list {
+    padding: 0;
+    list-style: none;
+}
+.card-list-item {
+    margin: 10px 0;
+    font-size: 20px;
+}
+.destinations-container {
+    display: flex;
+    justify-content: flex-start;
+    gap: 30px;
+    flex-wrap: wrap;
+    max-width: 820px;
+    width: 100%;
+}
+.destination-card {
+    background-color: #fff;
+    border-radius: 10px;
+    padding: 20px;
+    width: 360px;
+    max-width: 100%;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+}
+.destination-card:hover {
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+}
+.destination-img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 12px;
+}
+.destination-title {
+    font-size: 24px;
+    margin: 10px 0 6px;
+    color: #0073e6;
+}
+.destination-text {
+    font-size: 16px;
+    margin: 0;
+    color: #666;
+}
+.form {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+    max-width: 600px;
+    width: 100%;
+}
+.form-label {
+    display: block;
+    font-weight: bold;
+    margin: 10px 0 5px;
+}
+.form-input,
+.form-textarea {
+    width: 100%;
+    margin-bottom: 10px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+}
+.form-textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+.form-button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    background-color: #ff6f61;
+    color: #fff;
+    font-size: 16px;
+    cursor: pointer;
+}
+.form-button:hover {
+    background-color: #e05a4d;
+}
+.footer {
+    padding: 10px 0;
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+}
